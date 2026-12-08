@@ -1,7 +1,6 @@
-```markdown
 # Modo Robot
 
-**[Probar la demo](https://cristiangarciap.github.io/modo-robot/)**
+**[Probar la demo] (https://cristiangarciap.github.io/modo-robot/)**
 
 Landing para un taller familiar ficticio de robótica. La diseñé para que, al abrirla desde el móvil, una familia pueda entender qué robot va a montar, qué incluye el precio y cómo sería apuntarse.
 
